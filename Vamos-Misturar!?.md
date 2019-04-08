@@ -1,10 +1,14 @@
 ## 1. Objetivo
 
-O programa contido neste git tem como objetivo demonstrar uma aplicação prática para os algoritmos de ordenação O(n2) aprendidos no segundo módulo da disciplina Estrutura de Dados II.
+O programa contido neste repositório tem como objetivo demonstrar uma aplicação prática para os algoritmos de ordenação O(n2) aprendidos no segundo módulo da disciplina Estrutura de Dados II.
 
 ## 2. Algoritmos
 Foi usado:
 * **Insertion Sort**: 
+
+Algoritmo de ordenação, cujo funcionamento pode ser comparado a um jogador de cartas que ordena as cartas na mão (o jogador pega uma carta de cada vez e a insere na sua posição correta). No caso da utilização do algoritmo para ordenar estruturas de dados (arrays, listas, etc.), a estrutura em questão é percorrida e cada elemento vai sendo movido para sua posição correta, sendo colocado sempre antes/depois dos elementos maiores que ele, dependendo do tipo de ordenação (crescente ou decrescente).
+
+A utilização do algoritmo no sistema construído é justificada pela sua utilidade quando se utiliza pequenas entradas, além de ser de simples implementação e funcionar _no local_.
 
 ## 3. Dicionário
 * Variáveis
